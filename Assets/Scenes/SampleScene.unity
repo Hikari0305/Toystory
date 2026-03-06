@@ -423,12 +423,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   countdownText: {fileID: 1896358417}
   scoreText: {fileID: 1943986327}
-  duration: 5
+  settingCountdown: 10
   curtain: {fileID: 0}
   stages:
-  - {fileID: 1101638456}
-  - {fileID: 630739729}
+  - {fileID: 421565250}
   - {fileID: 761950955}
+  - {fileID: 1101638456}
   - {fileID: 630739729}
   ScorePanel: {fileID: 1773907957}
   scoreManager: {fileID: 1708879159}
@@ -932,7 +932,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &421931407
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2012,7 +2012,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &790578681
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2301,27 +2301,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6737160730821711897, guid: 697d7e9c1b8a24fff8b3a40acd4392f9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.51
+      value: 0.7503526
       objectReference: {fileID: 0}
     - target: {fileID: 6737160730821711897, guid: 697d7e9c1b8a24fff8b3a40acd4392f9, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 8.768919
+      value: 0.20955372
       objectReference: {fileID: 0}
     - target: {fileID: 6737160730821711897, guid: 697d7e9c1b8a24fff8b3a40acd4392f9, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.90314204
+      value: 0.09769074
       objectReference: {fileID: 0}
     - target: {fileID: 6737160730821711897, guid: 697d7e9c1b8a24fff8b3a40acd4392f9, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.4293139
+      value: 0.007085441
       objectReference: {fileID: 0}
     - target: {fileID: 6737160730821711897, guid: 697d7e9c1b8a24fff8b3a40acd4392f9, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.0044272565
+      value: 0.9925843
       objectReference: {fileID: 0}
     - target: {fileID: 6737160730821711897, guid: 697d7e9c1b8a24fff8b3a40acd4392f9, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.0021045224
+      value: -0.07199144
       objectReference: {fileID: 0}
     - target: {fileID: 6737160730821711897, guid: 697d7e9c1b8a24fff8b3a40acd4392f9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -3374,17 +3374,17 @@ MonoBehaviour:
     width: 0.2
   m_Looped: 0
   m_Waypoints:
-  - position: {x: -8.15488, y: 4.5, z: 5.568919}
+  - position: {x: -8.15488, y: 4.7403526, z: -2.9904463}
     roll: 0
-  - position: {x: -5.4211226, y: 0.5357783, z: 5.7399025}
+  - position: {x: -5.4211226, y: 3.322096, z: -7.873513}
     roll: 0
   - position: {x: 10.290414, y: 0.8873184, z: -5.4678836}
     roll: 0
-  - position: {x: 28.237045, y: 1.8599284, z: -2.1548388}
+  - position: {x: 38.21212, y: 1.8599284, z: 11.044337}
     roll: 0
-  - position: {x: 15.2359, y: 3.0445359, z: 5.74578}
+  - position: {x: 11.655716, y: 3.0445359, z: 28.508478}
     roll: 0
-  - position: {x: -8.15488, y: 4.5, z: 5.5814342}
+  - position: {x: -8.15488, y: 4.6522474, z: -2.975569}
     roll: 0
 --- !u!4 &1154368042 stripped
 Transform:
@@ -5455,9 +5455,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '5.0
-
-'
+  m_text: 10.0
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
   m_sharedMaterial: {fileID: 2164040, guid: 5302535af1044152a457ed104f1f4b91, type: 2}

@@ -2,14 +2,15 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using Unity.VisualScripting;
+using System;
 using UnityEngine;
 
 public class StageManager : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI countdownText;
     [SerializeField] private TextMeshProUGUI scoreText;
-    [SerializeField] private float duration = 5.0f;
-    private float countdownTime = 5.0f;
+    private float countdownTime = 10.0f;
+    public float settingCountdown = 10.0f;
     public CurtainUIController curtain;   // ← 型だけUI版に
 
     public GameObject[] stages;
@@ -59,7 +60,7 @@ public class StageManager : MonoBehaviour
         yield return new WaitUntil(() => curtain.IsFinished);
 
         // 2) ステージ切替
-        countdownTime = 5.0f;
+        countdownTime = settingCountdown;
         if (stages[currentStage]) stages[currentStage].SetActive(false);
         currentStage++;
         Debug.Log(currentStage);
@@ -101,10 +102,10 @@ public class StageManager : MonoBehaviour
     private IEnumerator AnimateScore()
     {
         float timer = 0f;
-        while(timer <duration)
+        while(timer < settingCountdown)
         {
             timer += Time.deltaTime;
-            float t = Mathf.Clamp01(timer / duration);
+            float t = Mathf.Clamp01(timer / settingCountdown);
             float progress = t * t * t * t;
             float currentValue = Mathf.Lerp(0, (float)scoreManager.score, progress);
 

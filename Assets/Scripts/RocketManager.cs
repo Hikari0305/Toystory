@@ -5,7 +5,7 @@ using UnityEngine;
 public class RocketManager : MonoBehaviour
 {
     public GameObject rocketPrefab;
-    public Transform spawnPoint;
+    public Transform[] spawnPoint;
     public float minInterval = 2f;
     public float maxInterval = 8f;
 
@@ -29,7 +29,7 @@ public class RocketManager : MonoBehaviour
             float interval = Random.Range(minInterval, maxInterval);
             yield return new WaitForSeconds(interval);
 
-            Instantiate(rocketPrefab, spawnPoint.position, Quaternion.identity);
+            Instantiate(rocketPrefab, spawnPoint[Random.Range(0, spawnPoint.Length)].position, Quaternion.identity);
         }
     }
 }
